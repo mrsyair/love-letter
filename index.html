@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6d1029">
+  <meta name="description" content="A little letter for Moe Pwint Phyu.">
+  <title>For Moe Pwint Phyu ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="petal-layer" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-heart">♡</span> A LETTER FOR YOU <span>♥</span></a>
+    <nav aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#letter">My Letter</a>
+      <a href="#reasons">Why You</a>
+      <a href="#question">The Question</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="flower flower-left" aria-hidden="true">✿</div>
+      <div class="flower flower-right" aria-hidden="true">✿</div>
+      <div class="photo-wrap">
+        <div class="photo-card">
+          <span class="photo-doodle">♡</span>
+          <img src="moe-pwint-phyu.jpg" alt="Moe Pwint Phyu in a sunflower field">
+          <div class="photo-caption">a little sunshine in my world</div>
+        </div>
+        <div class="ribbon">with love ♡</div>
+      </div>
+
+      <div class="hero-copy">
+        <p class="eyebrow"><span>✦</span> A little something for you <span>✦</span></p>
+        <p class="dear">Dear</p>
+        <h1>Moe Pwint Phyu<span class="title-heart">♡</span></h1>
+        <div class="ornament">────── ♥ ──────</div>
+        <p class="intro">You are someone truly special to me.<br>There’s something I’ve been wanting to tell you...</p>
+        <p class="highlight">Would you give me a chance<br>to be someone special in your life? <span>♥</span></p>
+        <button class="primary-btn" id="openLetter" type="button"><span>♡</span> Open My Heart <b>›</b></button>
+        <p class="tiny-note">A small message, from someone who thinks you're wonderful.</p>
+      </div>
+    </section>
+
+    <section class="letter-section hidden" id="letter" aria-live="polite">
+      <div class="section-heading"><span>♥</span><h2>A letter from my heart</h2><span>♥</span></div>
+      <article class="letter-paper">
+        <p class="letter-greeting">Dear Moe Pwint Phyu,</p>
+        <p>I may not always find the perfect words, but I want you to know that you bring a little more light into my days. Your smile, your kindness, and the person you are have made you someone I truly admire.</p>
+        <p>I don't want to rush you or make you feel pressured. I simply wanted to be honest about how I feel and ask if you'd be open to getting to know each other in a more special way.</p>
+        <p class="letter-signoff">With a sincere heart, <span>♡</span></p>
+      </article>
+    </section>
+
+    <section class="reasons" id="reasons">
+      <div class="section-heading"><span>♥</span><h2>A few things I adore about you</h2><span>♥</span></div>
+      <div class="reason-grid">
+        <article class="reason-card"><div class="reason-icon">☻</div><h3>Your Beautiful Smile</h3><p>It brightens my world.</p></article>
+        <article class="reason-card"><div class="reason-icon">♡</div><h3>Your Kind Heart</h3><p>Your kindness makes a difference.</p></article>
+        <article class="reason-card"><div class="reason-icon">✧</div><h3>Your Amazing Personality</h3><p>You're wonderful just as you are.</p></article>
+      </div>
+    </section>
+
+    <section class="question-section" id="question">
+      <p class="eyebrow">So, there's just one thing...</p>
+      <h2>Would you like to give <br>us a chance?</h2>
+      <p class="question-sub">Whatever your answer is, I'll respect it. I just wanted you to know. ♡</p>
+      <div class="answer-actions">
+        <button class="yes-btn" id="yesBtn" type="button">Yes, let's see where it goes ♡</button>
+        <button class="gentle-btn" id="laterBtn" type="button">I'd like some time</button>
+      </div>
+      <p class="response hidden" id="response" role="status"></p>
+    </section>
+  </main>
+
+  <footer>Made with care, just for Moe Pwint Phyu <span>♡</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
